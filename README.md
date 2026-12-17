@@ -4,9 +4,9 @@ The named places and the cities of **India** (IN), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 1,414,288 places in 115 part(s) of this repository
+- 1,414,255 places in 115 part(s) of this repository
 - 317,294 cities, towns, villages and hamlets in 24 file(s) under `cities/`
-- 77,721 transport stops and 5,113 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
+- 77,721 transport stops and 5,114 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -4154,7 +4154,7 @@ The cities and towns this repository names — **574 cities**, **4,373 towns** a
 | Sapatgram | town | 26.3309 | 90.1078 |
 | Saphale | town | 19.5786 | 72.8216 |
 | Sapotra | town | 26.2923 | 76.7536 |
-| Saputara | town | 20.5797 | 73.7479 |
+| Saputara | town | 20.5782 | 73.7464 |
 | Sarada | town | 24.1441 | 73.8243 |
 | Sarahan | town | 31.5093 | 77.7930 |
 | Sarai | town | 24.0419 | 82.1952 |
@@ -4932,7 +4932,7 @@ The cities and towns this repository names — **574 cities**, **4,373 towns** a
 | Zenhang Lamka | town | 24.3465 | 93.7029 |
 | Zira | town | 30.9713 | 74.9882 |
 | Zirakpur | town | 30.6557 | 76.8201 |
-| Ziro | town | 27.5387 | 93.8153 |
+| Ziro | town | 27.5387 | 93.8154 |
 | Zokhawthar | town | 23.3660 | 93.3839 |
 | Zunheboto | town | 26.0150 | 94.5289 |
 | سیہجرہ | town | 31.1170 | 74.6229 |
