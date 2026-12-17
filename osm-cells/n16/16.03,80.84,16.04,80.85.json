@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":16.03,"west":80.84,"north":16.04,"east":80.85},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13597563036",16.03545,80.84023,"","amenity/post_office"],["way/1465000062",16.03863,80.84003,"","public_transport/platform"]]}

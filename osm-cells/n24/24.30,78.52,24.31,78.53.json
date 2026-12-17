@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":24.3,"west":78.52,"north":24.31,"east":78.53},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7089008064",24.3034,78.52614,"Government Hospital Malthone","amenity/hospital"],["way/718456657",24.30865,78.52854,"","historic/fort"]]}

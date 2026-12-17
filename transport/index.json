@@ -1,0 +1,109 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "IN",
+  "name": "India"
+ },
+ "at": "2026-12-17T01:52:49Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 77721,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 9377,
+   "bytes": 899958,
+   "south": 6.8316,
+   "north": 9.8946
+  },
+  {
+   "file": "transport/stops/part-0002.json",
+   "count": 2754,
+   "bytes": 900061,
+   "south": 9.8946,
+   "north": 10.0547
+  },
+  {
+   "file": "transport/stops/part-0003.json",
+   "count": 8104,
+   "bytes": 899722,
+   "south": 10.0546,
+   "north": 11.6601
+  },
+  {
+   "file": "transport/stops/part-0004.json",
+   "count": 8979,
+   "bytes": 899743,
+   "south": 11.66,
+   "north": 12.9872
+  },
+  {
+   "file": "transport/stops/part-0005.json",
+   "count": 9359,
+   "bytes": 899746,
+   "south": 12.9871,
+   "north": 16.3101
+  },
+  {
+   "file": "transport/stops/part-0006.json",
+   "count": 9644,
+   "bytes": 899755,
+   "south": 16.3184,
+   "north": 19.0926
+  },
+  {
+   "file": "transport/stops/part-0007.json",
+   "count": 9799,
+   "bytes": 899757,
+   "south": 19.0925,
+   "north": 22.864
+  },
+  {
+   "file": "transport/stops/part-0008.json",
+   "count": 9971,
+   "bytes": 899795,
+   "south": 22.8648,
+   "north": 27.1028
+  },
+  {
+   "file": "transport/stops/part-0009.json",
+   "count": 7669,
+   "bytes": 899806,
+   "south": 27.1029,
+   "north": 29.6084
+  },
+  {
+   "file": "transport/stops/part-0010.json",
+   "count": 2065,
+   "bytes": 174103,
+   "south": 29.6098,
+   "north": 34.7334
+  }
+ ],
+ "bytes": 8272446,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 5113,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 1051,
+    "bytes": 900200
+   },
+   {
+    "file": "transport/routes/part-0002.json",
+    "count": 2442,
+    "bytes": 900143
+   },
+   {
+    "file": "transport/routes/part-0003.json",
+    "count": 1620,
+    "bytes": 539999
+   }
+  ],
+  "bytes": 2340342,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

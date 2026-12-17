@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":10.04,"west":77.5,"north":10.05,"east":77.51},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/130797234",10.04255,77.50487,"Annanji","landuse/residential"],["node/7252192189",10.04346,77.50673,"Kokila Hospital","amenity/hospital"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":28.62,"west":77.34,"north":28.63,"east":77.35},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/283784907",28.62328,77.34006,"","amenity/police"],["node/7025481517",28.62678,77.34839,"R K Medicare","amenity/hospital"]]}

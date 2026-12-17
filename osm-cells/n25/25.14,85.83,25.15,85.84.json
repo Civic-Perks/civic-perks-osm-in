@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":25.14,"west":85.83,"north":25.15,"east":85.84},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6968268044",25.14181,85.83651,"Apollo Clinic","amenity/clinic"],["way/746051680",25.14544,85.83535,"","amenity/prison"]]}

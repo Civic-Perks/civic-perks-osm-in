@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":30.29,"west":75.29,"north":30.3,"east":75.3},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7858649678",30.29273,75.29271,"Dr. Jagtar","amenity/doctors"],["node/7858649684",30.29443,75.29307,"Sidhu Nursing Home","amenity/clinic"]]}

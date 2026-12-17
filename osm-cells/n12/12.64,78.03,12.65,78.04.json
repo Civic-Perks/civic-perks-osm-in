@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":12.64,"west":78.03,"north":12.65,"east":78.04},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12564681279",12.64855,78.03793,"","amenity/place_of_worship"],["way/237350633",12.64972,78.03515,"Indian Oil","amenity/fuel"]]}

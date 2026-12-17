@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":23.47,"west":72.87,"north":23.48,"east":72.88},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/14101571551",23.47028,72.87684,"BPCL","man_made/charge_point"],["way/1550402181",23.47046,72.87687,"Sabarmati CNG","amenity/fuel"]]}

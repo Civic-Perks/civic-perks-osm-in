@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":11.42,"west":79,"north":11.43,"east":79.01},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4818477277",11.42107,79.00997,"","amenity/toilets"],["way/489622012",11.42123,79.00973,"Indian Oil","amenity/fuel"]]}

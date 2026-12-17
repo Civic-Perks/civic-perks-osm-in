@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":25.82,"west":80.56,"north":25.83,"east":80.57},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4376878409",25.82759,80.56889,"","amenity/charging_station"],["node/4376897092",25.82793,80.56908,"Bandwa","highway/bus_stop"]]}

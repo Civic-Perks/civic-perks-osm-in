@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":31.09,"west":75.06,"north":31.1,"east":75.07},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6371559095",31.09466,75.06303,"Jogiwala","public_transport/station"],["way/745262668",31.09477,75.06315,"","public_transport/platform"]]}

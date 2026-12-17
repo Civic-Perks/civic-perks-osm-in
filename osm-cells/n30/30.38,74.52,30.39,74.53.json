@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":30.38,"west":74.52,"north":30.39,"east":74.53},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4006886873",30.38099,74.52192,"Dhaba Restaurant","amenity/restaurant"],["way/624430829",30.38811,74.52265,"Indian Oil","amenity/fuel"]]}

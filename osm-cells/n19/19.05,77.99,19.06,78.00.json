@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":19.05,"west":77.99,"north":19.06,"east":78},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3535351774",19.05949,77.9988,"edbid  bus stop","highway/bus_stop"],["node/11959638690",19.05977,77.99702,"Kamol II","amenity/childcare"]]}

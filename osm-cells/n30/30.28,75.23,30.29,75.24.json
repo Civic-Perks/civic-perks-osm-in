@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":30.28,"west":75.23,"north":30.29,"east":75.24},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1957969923",30.28168,75.23707,"IBP","amenity/fuel"],["way/185492608",30.28883,75.2317,"Forest Area","landuse/forest"]]}

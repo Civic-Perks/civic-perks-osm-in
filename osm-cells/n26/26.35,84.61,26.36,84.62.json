@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":26.35,"west":84.61,"north":26.36,"east":84.62},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10243365034",26.35595,84.61616,"Sher","public_transport/station"],["way/1459288713",26.35642,84.61489,"","public_transport/platform"]]}

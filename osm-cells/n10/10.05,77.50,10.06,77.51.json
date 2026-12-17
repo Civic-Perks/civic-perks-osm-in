@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":10.05,"west":77.5,"north":10.06,"east":77.51},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6764011198",10.05175,77.50409,"","amenity/fuel"],["way/1201040251",10.05852,77.50949,"Madurapuri","power/substation"]]}

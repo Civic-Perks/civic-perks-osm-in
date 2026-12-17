@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":25.18,"west":74.63,"north":25.19,"east":74.64},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7271430174",25.18551,74.6349,"Government Hospital, Hamirgarh","amenity/hospital"],["way/1243398329",25.18686,74.63374,"","historic/fort"]]}

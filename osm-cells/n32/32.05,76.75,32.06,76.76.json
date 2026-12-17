@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":32.05,"west":76.75,"north":32.06,"east":76.76},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13274921655",32.05211,76.75859,"Cave Shelter","amenity/shelter"],["node/13274923712",32.05286,76.75924,"Water source","natural/spring"]]}

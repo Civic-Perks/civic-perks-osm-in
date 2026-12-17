@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":22.19,"west":78.5,"north":22.2,"east":78.51},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1250857742",22.19036,78.50697,"","aeroway/helipad"],["node/7288123555",22.19485,78.50569,"jharna hospital","amenity/hospital"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":15.73,"west":73.72,"north":15.74,"east":73.73},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7643338070",15.73524,73.72107,"Hospital Sawant","amenity/hospital"],["way/1158371822",15.73817,73.72152,"","amenity/place_of_worship"]]}

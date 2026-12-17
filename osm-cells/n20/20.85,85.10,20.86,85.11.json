@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":20.85,"west":85.1,"north":20.86,"east":85.11},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7713411931",20.85642,85.10141,"ECHS Poly Clinic","amenity/clinic"],["way/1317800338",20.85995,85.1008,"","public_transport/platform"]]}

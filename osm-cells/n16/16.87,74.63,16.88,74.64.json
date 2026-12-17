@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":16.87,"west":74.63,"north":16.88,"east":74.64},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4326666280",16.87322,74.63142,"MIDC Police Station","amenity/police"],["way/914927293",16.87822,74.63191,"Industry","building/industrial"]]}

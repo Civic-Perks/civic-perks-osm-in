@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":12.87,"west":75.01,"north":12.88,"east":75.02},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/170211003",12.87746,75.01721,"KSRTC Bus Depot","landuse/industrial"],["node/8187964225",12.87886,75.01874,"Federal Bank","amenity/bank"]]}

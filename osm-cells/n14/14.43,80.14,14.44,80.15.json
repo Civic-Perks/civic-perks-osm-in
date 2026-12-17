@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":14.43,"west":80.14,"north":14.44,"east":80.15},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12116313965",14.43208,80.14827,"","amenity/fuel"],["way/1270075540",14.43217,80.14276,"33KV/11KV Sub Station","power/substation"]]}

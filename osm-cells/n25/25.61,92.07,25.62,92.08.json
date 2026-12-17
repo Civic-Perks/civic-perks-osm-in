@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":25.61,"west":92.07,"north":25.62,"east":92.08},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6236002331",25.61508,92.07229,"","amenity/polling_station"],["way/666587165",25.6151,92.07253,"Ummir Polling Station","building/yes"]]}

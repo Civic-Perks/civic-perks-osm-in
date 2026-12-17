@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":16.42,"west":81.03,"north":16.43,"east":81.04},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12345907145",16.42277,81.03049,"","man_made/lighthouse"],["node/6202881685",16.42628,81.03681,"HP Petrol Pump","amenity/fuel"]]}

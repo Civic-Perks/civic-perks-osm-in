@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":32.04,"west":75.96,"north":32.05,"east":75.97},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7165542034",32.04164,75.96344,"PHC, Dhameta","healthcare/centre"],["way/227480146",32.04228,75.96341,"","amenity/school"]]}

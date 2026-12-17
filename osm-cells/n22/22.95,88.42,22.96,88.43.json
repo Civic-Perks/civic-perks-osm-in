@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":22.95,"west":88.42,"north":22.96,"east":88.43},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3455075695",22.95352,88.42351,"State Bank of India","amenity/bank"],["node/3455075696",22.95355,88.42319,"SBI ATM","amenity/atm"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":10.34,"west":77.57,"north":10.35,"east":77.58},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5527339221",10.34394,77.57513,"","amenity/restaurant"],["node/6272285121",10.34394,77.57517,"Break","highway/bus_stop"]]}

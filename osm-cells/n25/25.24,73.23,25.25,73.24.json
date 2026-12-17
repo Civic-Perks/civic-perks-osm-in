@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":25.24,"west":73.23,"north":25.25,"east":73.24},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4040275726",25.24133,73.23388,"bus stop","highway/bus_stop"],["node/14337020449",25.24154,73.23354,"Indian Oil","amenity/fuel"]]}

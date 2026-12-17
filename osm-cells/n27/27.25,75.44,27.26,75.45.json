@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":27.25,"west":75.44,"north":27.26,"east":75.45},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/793872612",27.25431,75.4424,"BADHAL","landuse/residential"],["node/7279062606",27.25788,75.4407,"PHC, Badhal","healthcare/hospital"]]}

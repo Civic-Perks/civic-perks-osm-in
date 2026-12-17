@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":23.65,"west":92.08,"north":23.66,"east":92.09},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1203024707",23.65535,92.08804,"","aeroway/helipad"],["node/11192446065",23.65698,92.08799,"BGB Camp","landuse/military"]]}

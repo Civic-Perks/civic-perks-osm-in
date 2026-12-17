@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":25.17,"west":92.01,"north":25.18,"east":92.02},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6598618485",25.17148,92.01945,"","amenity/bus_station"],["way/908135263",25.17365,92.01932,"Stone Crushing Units","landuse/industrial"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":30.21,"west":78.68,"north":30.22,"east":78.69},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9364673839",30.21959,78.6805,"","amenity/post_office"],["node/9364666225",30.21998,78.68089,"sbi","amenity/bank"]]}

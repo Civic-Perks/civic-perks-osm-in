@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":26.72,"west":73.92,"north":26.73,"east":73.93},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1214471722",26.72222,73.92287,"","amenity/place_of_worship"],["node/9870258640",26.72418,73.92044,"Bus to merta city","highway/bus_stop"]]}

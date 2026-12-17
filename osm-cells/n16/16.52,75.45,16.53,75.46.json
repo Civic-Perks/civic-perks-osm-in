@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":16.52,"west":75.45,"north":16.53,"east":75.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8187957520",16.52169,75.45813,"pkps bank","amenity/bank"],["way/910454116",16.52263,75.45909,"Bidari","landuse/residential"]]}

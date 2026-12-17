@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":20.16,"west":74.99,"north":20.17,"east":75},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3240570455",20.16527,74.9945,"aurala  bus stop","highway/bus_stop"],["node/7229316356",20.16633,74.99398,"PHC Aurala","healthcare/centre"]]}

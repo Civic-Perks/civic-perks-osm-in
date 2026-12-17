@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":10.11,"west":78.78,"north":10.12,"east":78.79},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13995191037",10.1118,78.78838,"Bus stop","highway/bus_stop"],["node/5305909273",10.11288,78.78655,"Kottaiyur","public_transport/station"]]}

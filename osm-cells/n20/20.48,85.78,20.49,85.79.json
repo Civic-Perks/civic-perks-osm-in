@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":20.48,"west":85.78,"north":20.49,"east":85.79},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1034626695",20.48073,85.78006,"","aeroway/helipad"],["node/4556713003",20.48162,85.78236,"New Bus Stand","amenity/bus_station"]]}

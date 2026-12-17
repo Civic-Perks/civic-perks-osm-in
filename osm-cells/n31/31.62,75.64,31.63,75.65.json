@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":31.62,"west":75.64,"north":31.63,"east":75.65},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3508293527",31.62503,75.64026,"Toll Booth","barrier/toll_booth"],["node/971639351",31.62635,75.64258,"","amenity/fuel"]]}

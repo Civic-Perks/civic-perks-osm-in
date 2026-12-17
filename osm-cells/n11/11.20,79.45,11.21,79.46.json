@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":11.2,"west":79.45,"north":11.21,"east":79.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/596126901",11.20667,79.45036,"","amenity/parking"],["node/7216726590",11.20714,79.45006,"Bus to Kumbakonam","highway/bus_stop"]]}

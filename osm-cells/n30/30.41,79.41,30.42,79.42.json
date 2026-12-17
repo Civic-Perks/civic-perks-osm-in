@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":30.41,"west":79.41,"north":30.42,"east":79.42},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12049310904",30.41346,79.41786,"","amenity/atm"],["node/12049281395",30.41474,79.41953,"Batula","highway/bus_stop"]]}

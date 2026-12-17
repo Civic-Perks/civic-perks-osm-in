@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":25.26,"west":80.19,"north":25.27,"east":80.2},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7095683061",25.26625,80.19528,"Government Hospital Gaurihar","amenity/hospital"],["way/1245183461",25.26719,80.19695,"","historic/fort"]]}

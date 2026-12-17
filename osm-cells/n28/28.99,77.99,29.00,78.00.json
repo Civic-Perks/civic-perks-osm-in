@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":28.99,"west":77.99,"north":29,"east":78},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1234898263",28.99446,77.99523,"","man_made/water_tower"],["node/7170687565",28.9991,77.99496,"Government Hospital Agwanpur","amenity/hospital"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":25.24,"west":78.45,"north":25.25,"east":78.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8438899664",25.24,78.45396,"Babina","public_transport/stop_position"],["way/908861734",25.24043,78.4546,"","public_transport/platform"]]}

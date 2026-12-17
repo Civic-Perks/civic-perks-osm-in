@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":31.19,"west":75.54,"north":31.2,"east":75.55},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6075966360",31.19602,75.54301,"","man_made/water_tower"],["way/646803881",31.19613,75.54363,"","amenity/school"]]}

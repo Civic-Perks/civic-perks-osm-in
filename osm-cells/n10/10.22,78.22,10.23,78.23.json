@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":10.22,"west":78.22,"north":10.23,"east":78.23},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/726568472",10.22507,78.22931,"","amenity/bus_station"],["node/7252192213",10.22583,78.22888,"General Hospital, Natham","amenity/hospital"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":31.53,"west":75.71,"north":31.54,"east":75.72},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/640356219",31.53003,75.71903,"","amenity/place_of_worship"],["node/6032533968",31.53048,75.71856,"","man_made/water_tower"]]}

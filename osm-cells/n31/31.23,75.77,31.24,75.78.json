@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":31.23,"west":75.77,"north":31.24,"east":75.78},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/123242061",31.23349,75.77121,"GRD College for Women","amenity/college"],["node/13403197629",31.23535,75.77525,"","man_made/water_tower"]]}

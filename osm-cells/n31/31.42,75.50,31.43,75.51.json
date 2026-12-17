@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":31.42,"west":75.5,"north":31.43,"east":75.51},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/477126609",31.42626,75.50969,"Friends Filling Station","amenity/fuel"],["way/122194771",31.42665,75.50724,"Kartarpur","power/substation"]]}

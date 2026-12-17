@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":10.08,"west":77.52,"north":10.09,"east":77.53},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6763538417",10.08295,77.52049,"","amenity/clinic"],["node/7845007581",10.08335,77.52079,"Primary Healthy Centre","healthcare/centre"]]}

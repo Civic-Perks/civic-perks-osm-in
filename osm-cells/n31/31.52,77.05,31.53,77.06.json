@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":31.52,"west":77.05,"north":31.53,"east":77.06},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7641994190",31.52894,77.05618,"Tuna Hospital","amenity/hospital"],["node/5142975950",31.52918,77.05622,"Tuna Bus Stop","highway/bus_stop"]]}

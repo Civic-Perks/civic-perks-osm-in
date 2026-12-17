@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":30.21,"west":75.77,"north":30.22,"east":75.78},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7866263709",30.21224,75.77368,"Dr. Pal","amenity/doctors"],["node/7153345452",30.21766,75.77643,"PHC Ubhawal","healthcare/centre"]]}

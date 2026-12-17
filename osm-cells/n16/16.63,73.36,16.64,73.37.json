@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":16.63,"west":73.36,"north":16.64,"east":73.37},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2532018425",16.63458,73.36,"","amenity/atm"],["node/2532019136",16.6373,73.36131,"Nate","highway/bus_stop"]]}

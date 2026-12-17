@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":11.32,"west":77.05,"north":11.33,"east":77.06},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6510755059",11.32343,77.05243,"","amenity/water_point"],["node/1481610465",11.32522,77.05896,"iluppanatham","highway/bus_stop"]]}

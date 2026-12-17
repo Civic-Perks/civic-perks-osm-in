@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":10.39,"west":79.75,"north":10.4,"east":79.76},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1671354688",10.39581,79.75333,"","amenity/bus_station"],["way/154430155",10.39857,79.75351,"Govt HS School","amenity/school"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":12.45,"west":78.34,"north":12.46,"east":78.35},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13097000378",12.45409,78.3496,"","amenity/atm"],["node/12261110296",12.45546,78.34964,"Private hospital","amenity/fixme"]]}

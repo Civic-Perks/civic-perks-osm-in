@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":15.26,"west":75.24,"north":15.27,"east":75.25},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1710008474",15.26,75.24429,"","amenity/toilets"],["way/341878537",15.26027,75.24434,"Kundgol Bus Stand","amenity/bus_station"]]}

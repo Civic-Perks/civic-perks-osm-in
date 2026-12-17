@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":29.08,"west":79.43,"north":29.09,"east":79.44},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4777203476",29.08185,79.43075,"Tanda Halt","public_transport/station"],["way/1017740855",29.08187,79.43106,"","public_transport/platform"]]}
